@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8de"/>
+      <stop offset=".55" stop-color="#f1eedd"/>
+      <stop offset=".8" stop-color="#f8e7c4"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="1050" cy="560" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbe3a6" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#f8e6bc" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#f8e6bc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cortina" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efe8d8"/>
+      <stop offset=".5" stop-color="#f8f3e8"/>
+      <stop offset="1" stop-color="#e8e0cd"/>
+    </linearGradient>
+    <linearGradient id="nevoa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6ea" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fbf6ea" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fbf6ea" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="2100" height="900" fill="url(#ceu)"/>
+  <rect width="2100" height="900" fill="url(#brilho)"/>
+  <circle cx="1050" cy="575" r="96" fill="#f7da9c"/>
+  <g fill="none" stroke="#8aa395" stroke-width="4" stroke-linecap="round">
+    <path d="M880 330q14-12 28 0q14-12 28 0"/>
+    <path d="M960 290q10-9 20 0q10-9 20 0"/>
+    <path d="M1180 360q12-10 24 0q12-10 24 0"/>
+  </g>
+  <path d="M0 640 C260 560 470 590 700 600 S1150 540 1400 585 S1850 560 2100 610 V900 H0Z" fill="#cfdccb"/>
+  <rect y="575" width="2100" height="70" fill="url(#nevoa)"/>
+  <path d="M0 700 C300 630 560 660 820 668 S1250 610 1520 650 S1900 640 2100 670 V900 H0Z" fill="#b2c7b0"/>
+  <path d="M0 765 C340 700 650 735 960 735 S1500 690 1800 720 S2020 730 2100 740 V900 H0Z" fill="#7f9f8b"/>
+  <path d="M0 830 C380 780 760 800 1100 795 S1700 770 2100 800 V900 H0Z" fill="#4f7464"/>
+  <path d="M0 880 C500 845 1000 860 1500 852 S1950 850 2100 860 V900 H0Z" fill="#17473b"/>
+  <g fill="#2f5a4c">
+    <path d="M560 790 q12-70 24 0z"/><path d="M590 795 q10-55 20 0z"/>
+    <path d="M1490 775 q14-80 28 0z"/><path d="M1524 780 q10-55 20 0z"/>
+  </g>
+  <path d="M-20 0 H330 C300 210 350 430 300 640 C270 780 320 860 300 900 H-20Z" fill="url(#cortina)" opacity=".93"/>
+  <path d="M90 0 C80 300 120 600 80 900 M200 0 C190 260 240 560 200 900" stroke="#ddd3bd" stroke-width="6" fill="none" opacity=".7"/>
+  <path d="M2120 0 H1770 C1800 210 1750 430 1800 640 C1830 780 1780 860 1800 900 H2120Z" fill="url(#cortina)" opacity=".93"/>
+  <path d="M2010 0 C2020 300 1980 600 2020 900 M1900 0 C1910 260 1860 560 1900 900" stroke="#ddd3bd" stroke-width="6" fill="none" opacity=".7"/>
+</svg>

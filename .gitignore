@@ -1,0 +1,15 @@
+node_modules/
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentos internos: ficam só neste computador
+PLANO.md
+marca/
+PLANO-TREGUA.md
+PLANO-APOIE.md
+
+# Gerado por npm run construir
+dist/

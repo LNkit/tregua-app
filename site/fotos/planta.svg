@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1ec"/>
+      <stop offset="1" stop-color="#e1e8df"/>
+    </linearGradient>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d9a6"/>
+      <stop offset="1" stop-color="#f6e9cc"/>
+    </linearGradient>
+    <linearGradient id="feixe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dca4" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f6dca4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vaso" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8794a"/>
+      <stop offset=".45" stop-color="#d39a64"/>
+      <stop offset="1" stop-color="#a86a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#parede)"/>
+  <rect x="90" y="70" width="380" height="470" rx="10" fill="#d5ddd2"/>
+  <rect x="108" y="88" width="344" height="434" rx="6" fill="url(#ceu)"/>
+  <path d="M108 420 C200 390 300 410 452 380 V522 H108Z" fill="#c9d6c2"/>
+  <path d="M108 470 C220 450 340 460 452 440 V522 H108Z" fill="#a9c1a8"/>
+  <path d="M280 88 V522 M108 305 H452" stroke="#d5ddd2" stroke-width="14"/>
+  <path d="M452 88 L1200 360 V800 H860 L452 522Z" fill="url(#feixe)"/>
+  <rect x="0" y="560" width="1200" height="240" fill="#d8ccb5"/>
+  <rect x="0" y="548" width="1200" height="22" fill="#c4b69c"/>
+  <path d="M0 570 H1200" stroke="#b5a68a" stroke-width="3"/>
+  <ellipse cx="780" cy="560" rx="170" ry="16" fill="#9c8b6e" opacity=".45"/>
+  <g opacity=".06" fill="#17352e">
+    <ellipse cx="960" cy="300" rx="70" ry="120" transform="rotate(30 960 300)"/>
+    <ellipse cx="1030" cy="420" rx="60" ry="100" transform="rotate(60 1030 420)"/>
+  </g>
+  <g stroke-linecap="round" fill="none">
+    <path d="M780 440 C770 360 740 290 690 220" stroke="#3f6658" stroke-width="8"/>
+    <path d="M790 440 C800 350 840 280 900 230" stroke="#3f6658" stroke-width="8"/>
+    <path d="M785 440 C785 360 790 280 800 170" stroke="#3f6658" stroke-width="8"/>
+    <path d="M775 440 C730 400 680 380 620 380" stroke="#3f6658" stroke-width="7"/>
+    <path d="M795 440 C850 410 900 400 960 405" stroke="#3f6658" stroke-width="7"/>
+  </g>
+  <g>
+    <path d="M690 220 C610 200 590 110 660 70 C700 130 720 170 690 220Z" fill="#57806e"/>
+    <path d="M690 220 C670 160 665 120 660 70" stroke="#2f5a4c" stroke-width="3" fill="none"/>
+    <path d="M900 230 C980 220 1010 140 950 90 C910 140 885 185 900 230Z" fill="#6f927f"/>
+    <path d="M900 230 C925 170 940 130 950 90" stroke="#3f6658" stroke-width="3" fill="none"/>
+    <path d="M800 170 C750 120 770 40 820 20 C845 80 840 130 800 170Z" fill="#17473b"/>
+    <path d="M800 170 C812 110 818 60 820 20" stroke="#0f3329" stroke-width="3" fill="none"/>
+    <path d="M620 380 C560 400 510 360 520 310 C580 310 615 340 620 380Z" fill="#7f9f8b"/>
+    <path d="M960 405 C1020 420 1070 380 1060 330 C1000 330 965 360 960 405Z" fill="#57806e"/>
+    <path d="M745 300 C690 290 680 230 715 205 C745 245 755 270 745 300Z" fill="#2f5a4c"/>
+    <path d="M835 300 C890 290 905 230 870 205 C838 245 825 270 835 300Z" fill="#3f6658"/>
+  </g>
+  <path d="M690 430 H880 L860 560 H710Z" fill="url(#vaso)"/>
+  <rect x="680" y="418" width="210" height="30" rx="6" fill="#c4875a"/>
+  <path d="M700 448 H870" stroke="#9c6236" stroke-width="3" opacity=".6"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "tregua",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "construir": "node construir.mjs",
+    "start": "node construir.mjs && node servidor.mjs",
+    "test": "node --test \"testes/*.test.mjs\""
+  }
+}
